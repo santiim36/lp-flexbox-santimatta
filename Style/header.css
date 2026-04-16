@@ -1,0 +1,27 @@
+header {
+    background-color: rgb(140, 209, 250);
+}
+
+.header-ul-lists {
+    list-style: none;
+    display: flex;
+
+    li {
+        margin: 10px;
+        border-radius: 10px;
+        padding: 5px;
+        
+        
+        
+        &:hover {
+            background-color: #1c5052;
+        }
+
+    }
+    a{
+        text-decoration: none;
+        color: #000000;
+    }
+
+    
+}
